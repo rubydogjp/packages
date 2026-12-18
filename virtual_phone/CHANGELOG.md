@@ -4,6 +4,7 @@
 - Fit the screen of these devices to the new frames: the screen position and corner radius now follow the drawings
 - iPhone 14: use the safe area reported by iOS (portrait 47 / 34, landscape 47 / 47 / 21) and a corner radius of 47.23 instead of 30
 - T-Mobile G1: square screen corners and no safe area, as on the real device
+- Remove the unused `g1-close.png` image
 
 ## 2.0.3
 
