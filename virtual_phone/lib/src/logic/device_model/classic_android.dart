@@ -9,28 +9,18 @@ final classicAndroid = DeviceModel(
   hardwareImageUri: 'assets/images/classic-android.png',
   hardwareScreen: const HardwareScreen(
     bezelRatio: BezelRatio(
-      left: 0.481499,
-      top: 0.105429,
-      right: 0.044118,
-      bottom: 0.304485,
+      left: 0.490607,
+      top: 0.116766,
+      right: 0.053235,
+      bottom: 0.315822,
     ),
     logicalWidth: 320,
     logicalHeight: 480,
-    logicalCornerRadius: 8.96,
+    logicalCornerRadius: 0,
     pixelRatio: 1,
     safeArea: DeviceSafeArea(
-      portrait: EdgeInset(
-        left: 0,
-        top: 8.96,
-        right: 0,
-        bottom: 8.96,
-      ),
-      landscape: EdgeInset(
-        left: 8.96,
-        top: 0,
-        right: 8.96,
-        bottom: 0,
-      ),
+      portrait: EdgeInset.zero,
+      landscape: EdgeInset.zero,
     ),
   ),
   os: const SoftwareOS(

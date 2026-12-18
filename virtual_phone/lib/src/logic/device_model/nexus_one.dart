@@ -9,10 +9,10 @@ final nexusOne = DeviceModel(
   hardwareImageUri: 'assets/images/nexus-one.png',
   hardwareScreen: const HardwareScreen(
     bezelRatio: BezelRatio(
-      left: 0.083673,
-      top: 0.109856,
-      right: 0.083673,
-      bottom: 0.191992,
+      left: 0.095714,
+      top: 0.119959,
+      right: 0.095714,
+      bottom: 0.202074,
     ),
     logicalWidth: 320,
     logicalHeight: 533.3333,

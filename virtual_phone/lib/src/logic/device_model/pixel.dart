@@ -9,10 +9,10 @@ final pixel = DeviceModel(
   hardwareImageUri: 'assets/images/pixel.png',
   hardwareScreen: const HardwareScreen(
     bezelRatio: BezelRatio(
-      left: 0.061522,
-      top: 0.114611,
-      right: 0.070858,
-      bottom: 0.129512,
+      left: 0.056974,
+      top: 0.110633,
+      right: 0.066273,
+      bottom: 0.125533,
     ),
     logicalWidth: 411.4286,
     logicalHeight: 731.4286,

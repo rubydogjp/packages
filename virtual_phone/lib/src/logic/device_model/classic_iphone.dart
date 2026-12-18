@@ -9,10 +9,10 @@ final classicIphone = DeviceModel(
   hardwareImageUri: 'assets/images/classic-iphone.png',
   hardwareScreen: const HardwareScreen(
     bezelRatio: BezelRatio(
-      left: 0.098148,
-      top: 0.172925,
-      right: 0.087037,
-      bottom: 0.174901,
+      left: 0.099926,
+      top: 0.180377,
+      right: 0.090222,
+      bottom: 0.175229,
     ),
     logicalWidth: 320,
     logicalHeight: 480,
