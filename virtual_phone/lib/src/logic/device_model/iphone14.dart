@@ -16,7 +16,7 @@ final iphone14 = DeviceModel(
     ),
     logicalWidth: 390,
     logicalHeight: 844,
-    logicalCornerRadius: 47.32,
+    logicalCornerRadius: 47.23,
     pixelRatio: 3,
     safeArea: DeviceSafeArea(
       portrait: EdgeInset(

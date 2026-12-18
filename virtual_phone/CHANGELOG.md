@@ -2,7 +2,7 @@
 
 - Redraw the frames of the five real devices (the original iPhone, T-Mobile G1, Nexus One, Pixel and iPhone 14) realistically, with the screen opening sized from the official display specifications
 - Fit the screen of these devices to the new frames: the screen position and corner radius now follow the drawings
-- iPhone 14: use the safe area reported by iOS (portrait 47 / 34, landscape 47 / 47 / 21) and a corner radius of 47.32 instead of 30
+- iPhone 14: use the safe area reported by iOS (portrait 47 / 34, landscape 47 / 47 / 21) and a corner radius of 47.23 instead of 30
 - T-Mobile G1: square screen corners and no safe area, as on the real device
 
 ## 2.0.3
